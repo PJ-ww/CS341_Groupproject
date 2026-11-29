@@ -24,7 +24,7 @@
 
 ## Demo Video
 
-[![CS341 Demo](https://img.youtube.com/vi/vEXtP3JA8TA/maxresdefault.jpg)](https://youtu.be/vEXtP3JA8TA)
+[![CS341 Demo](https://img.youtube.com/vi/EZN07E34V3A/maxresdefault.jpg)](https://youtu.be/EZN07E34V3A)
 
 ## 1. Problem
 
