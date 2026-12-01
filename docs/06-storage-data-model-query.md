@@ -1,4 +1,4 @@
-# 06 — Data Storage, Data Model & Query (คนที่ 4)
+# 06 — Data Storage, Data Model & Query
  
 ## 1. หน้าที่ของชั้นนี้
  
